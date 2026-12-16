@@ -33,7 +33,7 @@
 
 ## 3. Демо на GitHub Pages: как открыть и что проверить
 
-**Адрес демо:** https://bojulka2-ship-it.github.io/tver-stone-demo/
+**Адрес демо:** https://bojulka2.github.io/tver-stone-demo/
 
 Открывается в любом браузере без скачивания и логина, работает из РФ (HTTP/2 и HTTP/1.1). Ничего устанавливать не нужно.
 
